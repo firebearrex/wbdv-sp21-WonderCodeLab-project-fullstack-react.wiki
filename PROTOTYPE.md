@@ -11,10 +11,10 @@ Enter a place name into the input box
 
 1.1 geocode and get latitude and longitude using Google Maps Geocoder API
 
-    `    import PlacesAutocomplete, {
-      geocodeByAddress,
-      getLatLng,
-    } from 'react-places-autocomplete';`
+        import PlacesAutocomplete, {
+          geocodeByAddress,
+          getLatLng,
+        } from 'react-places-autocomplete';
 
         geocodeByAddress(address)
           .then((results) => getLatLng(results[0]))
